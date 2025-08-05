@@ -2,7 +2,7 @@
 document.addEventListener('DOMContentLoaded', function() {
     
     // Token configuration - UPDATE THIS WHEN YOU HAVE YOUR TOKEN
-    const TOKEN_ADDRESS = 'YOUR_UNFAZED_TOKEN_ADDRESS_HERE'; // Replace with your token address
+    const TOKEN_ADDRESS = '4GVpTfgHeiH3XAAq6ReZj9SenrtkK22ag3v4FMXbbonk'; // Replace with your token address
     const API_KEY = '348115ea-b619-4a5e-a035-38d79e8fc4d3';
     
     // Get elements
